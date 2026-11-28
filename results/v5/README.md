@@ -71,6 +71,8 @@ The frozen holdout audit found zero answer-in-question or lexical-overlap failur
 The blinded error review and an exact training replay from frozen inputs remain open.
 
 The [machine-readable metrics](metrics.json) include per-seed counts, paired statistics, and SHA-256 digests for the source evidence.
-The [file checksums](SHA256SUMS) cover the write-up, metrics, and figures in this directory.
+The [file checksums](SHA256SUMS) cover the write-up, metrics, figures, guides, and verifier in this directory.
+The [artifact index](ARTIFACTS.md) maps the results to their inputs, evaluations, and checkpoints.
+The [reproducibility guide](REPRODUCE.md) shows how to rescore the archived predictions.
 The source passages are derived from OpenStax, Rice University, via the [OpenStax paragraphs dataset](https://huggingface.co/datasets/HuggingFaceTB/openstax_paragraphs).
-See the [repository license](../../LICENSE) for the OpenStax attribution and accounting-textbook license correction.
+See the [V5 data license notice](DATA_LICENSE.md) for attribution and the correction covering six textbooks.
